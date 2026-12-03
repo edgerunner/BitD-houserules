@@ -163,3 +163,28 @@ Debt acquired this way is a kind of temporary trauma. It occupies one of their t
 The scoundrel earns experience points when they struggle because of their debt. If there
 are no trauma slots left, it forces the scoundrel into early retirement. The debt clears
 when they pay one coin more than the amount owed.
+
+## You don't know until you do
+
+Gather info is a delayed roll.
+
+When gathering info before the score, the players ask a question and tell which action they use to get
+to the answer. (any bonus dice ie. help/push/bargain is also decided here) They either let the GM answer
+it or answer it themselves. Their call. If the latter, the GM sets the position on how plausible their
+answer is. The answer is here already, so consider the required effect to get that much detail. Adjust the
+position as necessary.
+
+Make a note of the roll setup. Question, answer, action, position.
+
+They don't roll anything until the shit hits the fan. They only roll the pre-arranged dice when
+they do have to use or face the answer during the score. So it's a surprise for everyone.
+
+- **6+6:** The answer turns out to be absolutely right, and the information is incredibly precise.
+  Counts as if you got **assistance** if you act on the information.
+- **6:** The answer turns out to be mostly right. Anything different is cosmetic detail.
+- **4-5:** The answer is practically right, but there's a "but" or an "and". A **complication** that
+  fits the position noted before.
+- **1-3:** The answer couldn't be more wrong. Surprise. Now you find that you put yourself in
+  a brand new _<insert pre-determined position>_ situation.
+
+Resisting consequences here does not negate the surprise information. It just means you could avoid walking into it. Still there, but you noticed early enough and have the initiative to act on it.
