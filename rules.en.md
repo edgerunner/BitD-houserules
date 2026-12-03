@@ -188,3 +188,25 @@ they do have to use or face the answer during the score. So it's a surprise for 
   a brand new _<insert pre-determined position>_ situation.
 
 Resisting consequences here does not negate the surprise information. It just means you could avoid walking into it. Still there, but you noticed early enough and have the initiative to act on it.
+
+> #### Example
+> 
+> The crew is sneaking into the Sparkwrights' tower to do some industrial espionage. The hound says
+> an ex-sparkwright friend told him that the lab floor is unguarded. The GM decides that this is _risky_
+> information. The cutter asks if the friend knows where the guards are. The GM says yes, but that's
+> _desparate_ to rely on it.
+> 
+> Once they get to the lab floor, the hound rolls _Consort_ to see if the information was good.
+> 
+> - **6+6:** The floor is unguarded and they have the exact position of the single guard
+>   patrolling the staircase.
+> - **6:** The floor is really unguarded. The guards are mostly in a guard room in the next floor
+>   and the occasional patrol that doesn't normally round the lab floor.
+> - **4-5 risky:** The floor is unguarded, but not unpopulated. There are lab personnel and janitors
+>   who could raise an alarm and summon guards.
+> - **4-5 desperate:** The lab floor is unguarded for a reason. It's a hazard zone with multiple
+>   dangerous electroplasmic experiments that could hurt someone who doesn't know what they are doing.
+> - **1-3 controlled:** The lab floor is very much guarded. At least you noticed before you walked in.
+> - **1-3 risky:** That friend said unguarded, but there are guards there who just saw you walk in.
+>   They are curious about the strangers in a floor where they shouldn't be. One of them motions the crew
+>   to walk over.
