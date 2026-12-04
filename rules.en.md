@@ -222,3 +222,127 @@ When gathering dice for an entanglement roll after a score, use the highest of
 
 If the fiction makes one of those irrelevant, ignore it. If the fiction points
 at another source for the number of dice, consider it.
+
+## Burning the hour of silk oil
+
+This is an overhaul of the crafting system to bring it in line with the Blades' idea of
+act-first-plan-later.
+
+The idea is that the scoundrels spend some time in the workshop/lab/library on their
+downtime, but we don't know what they are working on until they reveal it. This can
+very well be during a score, where they may suddenly brandish the strange contraption
+they spent weeks poring over in the workshop. Everyone, including the player learns
+only at that point.
+
+### Late hours at the workshop/library/lab
+
+The scoundrel can use a downtime activity to gather _invention dice_ in one of these fields:
+
+- Mundane
+- Sparkcraft
+- Alchemical
+- Arcane
+
+The player picks the field and rolls an appropriate action. (Study, Tinker, Survey etc.)
+The result determines the number of banked invention dice in that field, just like a
+long-term-project ticks a clock. We just don't know what the clock is for yet.
+
+- **1-3:** Bank 1 invention dice
+- **4-5:** Bank 2 invention dice
+- **6:** Bank 3 invention dice
+- **6+6:** Bank 5 invention dice
+- _Crew has the workshop upgrade:_ Bank an additional invention die
+
+Keep a record of these banked invention dice, per field. They will be needed later.
+The scoundrels may keep an individual tally, or keep a collective tally for the whole
+crew, their call. Inventing can be a collaborative activity.
+
+### So that's what you've been working on
+
+The moment of truth comes when a scoundrel decides to reveal what those long hours were for.
+The reveal can be at any point in the game, even in the middle of a score. (Especially in the
+middle of the score, that's the reason behind this hack anyway).
+
+At reveal time, go through these steps instead of the questions in the book:
+
+1. GM asks: “What type of creation is it and what does it do?” Player answers. A
+   creation might be mundane, alchemical, arcane, or spark-craft. This determines
+   the pool of invention dice this will pull from.
+2. Player asks: "Why hasn't anyone invented this yet?". The GM answers with a drawback
+   or two.
+3. The player grabs any number of dice from their banked invention dice. They may
+   ask for bonus dice in exchange for extra drawbacks the GM will put forward.
+4. The player rolls all the dice, and proceeds in assigning them as below. That's
+   the invention, and it comes with a crafted prototype for free. If the player wants
+   more, they should craft them as usual.
+
+#### Assigning the dice
+
+Once the player has a number of rolled dice, they proceed in assigning them to the various
+aspects of the invention. The assignments correspond to the **Magnitude** table (Blades in the
+Dark page 221). The player should decide for at least the 6 aspects in that table; Area, scale,
+duration, range, quality and force. The player could also assign dice to drawbacks to mitigate them.
+If the invention does multiple things, the GM can ask for extra aspects for the secondary functions.
+
+With the aspects, the assigned dice correspond as below to the magnitude table.
+
+- **No dice:** Magnitude 0
+- **1-3:** Magnitude 1
+- **4-5:** Magnitude 2
+- **6:** Magnitude 3
+- **An extra 6:** Magnitude +1
+
+The player may also assign dice to drawbacks as below.
+
+#### Drawbacks
+
+The assigned dice correspond to the level of the drawback in parantheses.
+_(No dice/1-3/4-5/6/6+6)_ A critical usually corresponds to eliminating the
+drawback altogether.
+
+- **Complex:** You’ll have to create it in _(5/4/3/2/1) stages_; One downtime activity
+  and crafting roll is needed per stage.
+- **Conspicuous:** This creation doesn’t go unnoticed. Take _(4/3/2/1/0) heat_ if it’s
+  used any number of times on an operation.
+- **Loud:** This creation immediately draws attention when it's used. Put _(5/3/2/1/0) ticks_ on
+  an appropriate alert clock whenever it's activated.
+- **Consumable:** This creation has _(1/2/3/6/12)_ uses before it needs to be replenished/rebuilt.
+- **Expensive:** This creation requires expensive items or materials worth _(4/3/2/1/0) coin_
+  when it is crafted.
+- **Unreliable:** When you use the item, make a fortune roll with _(0,1,2,3,X) dice_ to see how
+  well it performs. 6: as expected, 4-5: reduced magnitude, 1-3: fizzles out.
+- **Volatile:** The item produces a dangerous or troublesome side-effect as _level (4/3/2/1/0) harm_
+  for the user, specified by the GM. A side-effect is a consequence, and may be resisted.
+- **Heavy:** This item is bulky and difficult to transport. It occupies _(2+2/3/2/1/0) load_
+  (2+2 means that a single person can't carry it. Two people must carry the parts and reassemble
+  it before using. Or use a cart, barge etc.)
+
+#### Invention abilities
+
+- **Alchemist (Leech):** When you **invent** a creation with _alchemical_ features, after you roll
+  your alchemical invention dice, you may keep some, return the others to your pool and at your
+  option, take some more from your pool to roll. When you **craft** an _alchemical_ invention, take +1d.
+  Bank _6 alchemical invention dice_ when you take this ability.
+
+- **Artificer (Leech):** When you **invent** a creation with _spark-craft_ features, after you roll
+  your spark-craft invention dice, you may keep some, return the others to your pool and at your
+  option, take some more from your pool to roll. When you **craft** an _spark-craft_ invention, take +1d.
+  Bank _6 spark-craft invention dice_ when you take this ability.
+
+- **Starnge methods (Whisper):** When you **invent** a creation with _arcane_ features, after you roll
+  your arcane invention dice, you may keep some, return the others to your pool and at your
+  option, take some more from your pool to roll. When you **craft** an _arcane_ invention, take +1d.
+  Bank _6 arcane invention dice_ when you take this ability.
+
+### Crafting
+
+To craft a known invention, spend one **downtime activity** to make a **Tinker** roll.v Take +1d
+if the crew has the **workshop** upgrade. The outcome describes how well the actual product matches
+the blueprint. You can spend coin 1:1 to bump the result level up.
+
+- **1-3:** The GM adds a new drawback as if a 4-5 was assigned to it,
+  or worsens an existing one by two steps.
+- **4-5:** The GM adds a new drawback as if a 6 was assigned to it,
+  or worsens an existing one by one step.
+- **6:** Exactly as the blueprint.
+- **An extra 6:** You just had a spark of inventiveness. Bank an invention die of the matching field.
