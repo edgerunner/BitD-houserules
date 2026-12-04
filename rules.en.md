@@ -22,8 +22,8 @@ Your armor isn't usable until you fix it.
 
 ## Dynamic downtime
 
-The original _"2 free downtime actions and more with coin/rep"_ mechanic is no more. The crew can
-take any number of downtime actions between them as they like. Directly in downtime, or as a
+The original _"2 free downtime activities and more with coin/rep"_ mechanic is no more. The crew can
+take any number of downtime activities between them as they like. Directly in downtime, or as a
 flashback. It's the same.
 
 Every time they do so, I bank a die. Then I use the banked die to roll for other factions' clocks.
@@ -53,7 +53,7 @@ it goes back at 2:1. That's the book way of liquidating your assets at a loss fo
 If you're not in a hurry, you may turn that liquidation process into a long-term project. You state
 the intended amount of stash you want to cash in and start a clock. Decide on the clock size based
 on the economics of your table, I currently use a 4-clock. Or set the size of the clock based on the
-amount, including no-clock (just a downtime action). When that clock is filled, you cash in
+amount, including no-clock (just a downtime activity). When that clock is filled, you cash in
 the stated amount of stash 1:1.
 
 ### Supplemental extras for liquidity
@@ -101,8 +101,8 @@ the level of the harm effect they just invoked.
 Once the pain clock is filled, the scoundrel can just indulge their vice in downtime as usual,
 and that gets the additional benefit of moving every instance of harm one level down.
 
-Healing (the downtime action) on the other hand, is just supervised pain. If the pain clock isn't full
-yet, the scoundrel can, with the help of a physicker, suffer without risk as a downtime action,
+Healing (the downtime activity) on the other hand, is just supervised pain. If the pain clock isn't full
+yet, the scoundrel can, with the help of a physicker, suffer without risk as a downtime activity,
 and fill the clock up, as in the book version of the rule. Then if the clock is filled, harm goes down
 without indulging vice.
 
@@ -194,7 +194,7 @@ Resisting consequences here does not negate the surprise information. It just me
 > The crew is sneaking into the Sparkwrights' tower to do some industrial espionage. The hound says
 > an ex-sparkwright friend told him that the lab floor is unguarded. The GM decides that this is _risky_
 > information. The cutter asks if the friend knows where the guards are. The GM says yes, but that's
-> _desparate_ to rely on it.
+> _desperate_ to rely on it.
 >
 > Once they get to the lab floor, the hound rolls _Consort_ to see if the information was good.
 >
