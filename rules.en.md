@@ -190,14 +190,14 @@ they do have to use or face the answer during the score. So it's a surprise for 
 Resisting consequences here does not negate the surprise information. It just means you could avoid walking into it. Still there, but you noticed early enough and have the initiative to act on it.
 
 > #### Example
-> 
+>
 > The crew is sneaking into the Sparkwrights' tower to do some industrial espionage. The hound says
 > an ex-sparkwright friend told him that the lab floor is unguarded. The GM decides that this is _risky_
 > information. The cutter asks if the friend knows where the guards are. The GM says yes, but that's
 > _desparate_ to rely on it.
-> 
+>
 > Once they get to the lab floor, the hound rolls _Consort_ to see if the information was good.
-> 
+>
 > - **6+6:** The floor is unguarded and they have the exact position of the single guard
 >   patrolling the staircase.
 > - **6:** The floor is really unguarded. The guards are mostly in a guard room in the next floor
@@ -210,3 +210,15 @@ Resisting consequences here does not negate the surprise information. It just me
 > - **1-3 risky:** That friend said unguarded, but there are guards there who just saw you walk in.
 >   They are curious about the strangers in a floor where they shouldn't be. One of them motions the crew
 >   to walk over.
+
+## Ways of entanglement
+
+When gathering dice for an entanglement roll after a score, use the highest of
+
+- The crew's wanted level (default)
+- The security level of the district
+- The tier of the target faction
+- The tier of the faction you're at war with
+
+If the fiction makes one of those irrelevant, ignore it. If the fiction points
+at another source for the number of dice, consider it.
