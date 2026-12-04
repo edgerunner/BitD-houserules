@@ -170,3 +170,183 @@ Mangırla mukavemet gösteren bir haydut eğer zarında attığı mangırı öde
 Bu şekilde edinilen borç, bir çeşit geçici kabus gibidir. Kabus boşluklarından birini işgal eder.
 Haydut borcu yüzünden sıkıntı çektiğinde tecrübe puanı kazandırır. Eğer kabus yazacak yer kalmadıysa
 haydudu erken emekliliğe zorlar. Borçlu olunan mangırın bir fazlasını ödeyince geçer.
+
+## İş başa düşünce belli olur
+
+Malumat toplama zarı sonradan atılır.
+
+İşten önce malumat toplayan oyuncular bir soru sorar ve cevaba ulaşmak için hangi hareketi kullanacaklarını
+söyler. (Yardım, gayret veya şeytan akdinden gelen avanta zarlar da burada belirlenir.) Soruyu ister
+oyun yöneticisine bırakırlar, ister kendileri cevaplarlar. Kendileri cevaplarsa oyun yöneticisi, cevabın
+ne kadar akla yatkın olduğuna göre vaziyeti belirler. Cevap zaten belli olduğundan bu kadar ayrıntıya
+ulaşmak için gereken tesiri hesaba katın. Gerekirse vaziyeti ayarlayın.
+
+Zar için belirlediklerinizi bir kenara yazın. Soru, cevap, hareket ve vaziyet.
+
+Dananın kuyruğu sonra kopar. Oyuncular önceden belirlenen zarları ancak iş sırasında cevaba dayanarak
+hareket etmeleri ya da cevabın doğruluğuyla yüzleşmeleri gerektiğinde atar. Sonuç herkese sürpriz olur.
+
+- **6+6:** Cevap tam isabet çıkar, bilgi de şaşılacak kadar kesindir.
+  Bu bilgiye dayanarak hareket ederseniz **yardım** almış sayılırsınız.
+- **6:** Cevap büyük ölçüde doğru çıkar. Farklar önemsiz ayrıntılardır.
+- **4-5:** Cevap iş görür ama bir “ama” ya da “ve” vardır. Önceden not edilen vaziyete uygun
+  bir **sıkıntı** çıkar.
+- **1-3:** Cevap baştan aşağı yanlıştır. Sürpriz! Kendinizi yepyeni bir
+  _<önceden belirlenen vaziyeti yazın>_ vaziyete sokmuşsunuzdur.
+
+Burada bedellere mukavemet etmek, ortaya çıkan bilgiyi geçersiz kılmaz. Sadece kör kör ortasına
+düşmekten yırttınız demektir. Tehlike hâlâ oradadır ama onu zamanında fark etmişsinizdir ve
+harekete geçme sırası sizdedir.
+
+> #### Örnek
+>
+> Tayfa, sanayi casusluğu için Çakıncıların kulesine sızıyor. Tazı, eski bir Çakıncı dostunun
+> laboratuvar katında nöbetçi olmadığını söylediğini anlatıyor. Oyun yöneticisi bu bilgiye güvenmenin
+> _tekinsiz_ olduğuna karar veriyor. Pala, dostunun nöbetçilerin nerede olduğunu bilip bilmediğini soruyor.
+> Oyun yöneticisi bildiğini ama buna güvenmenin _vahim_ olduğunu söylüyor.
+>
+> Laboratuvar katına varınca Tazı, bilginin doğru olup olmadığını görmek için _Muhabbet_ zarını atıyor.
+>
+> - **6+6:** Katta nöbetçi yok ve merdivende devriye gezen tek nöbetçinin tam yerini biliyorlar.
+> - **6:** Katta gerçekten nöbetçi yok. Nöbetçilerin çoğu bir üst kattaki nöbetçi odasında.
+>   Ara sıra devriye geziyorlar ama normalde laboratuvar katına uğramıyorlar.
+> - **4-5 tekinsiz:** Katta nöbetçi yok ama içeride laboratuvar çalışanları ve hademeler var.
+>   Alarm verip nöbetçileri çağırabilirler.
+> - **4-5 vahim:** Laboratuvar katı boşuna nöbetçisiz bırakılmamış. Tehlikeli elektroplazmik deneylerle
+>   dolu bu katta ne yaptığını bilmeyen biri hasar görebilir.
+> - **1-3 hakim:** Laboratuvar katında bal gibi nöbetçi var. Neyse ki içeri girmeden fark ettiniz.
+> - **1-3 tekinsiz:** Dostunuz nöbetçi yok demişti ama nöbetçiler içeri girdiğinizi gördü.
+>   Bu katta işi olmayan yabancıları merak ediyorlar. Biri tayfaya yanına gelmesini işaret ediyor.
+
+## Belânın yolları
+
+İşten sonra belâ zarı için zar toplarken aşağıdakilerin en yükseğini kullanın.
+
+- Tayfanın firari seviyesi (her zamanki)
+- Semtin emniyet seviyesi
+- Hedef camianın kademesi
+- Savaşta olduğunuz camianın kademesi
+
+Kurgu bunlardan birini alakasız kılıyorsa onu hesaba katmayın. Kurgu, zar sayısını belirlemek için
+başka bir ölçüye işaret ediyorsa onu da değerlendirin.
+
+## Kandil sabaha dek yanar
+
+Bu düzenleme, imalat sistemini Blades in the Dark'ın önce işe girişip planı sonra yapma
+anlayışına uyarlar.
+
+Haydutlar mola vakti atölyede, laboratuvarda ya da kütüphanede vakit geçirir. Ne üzerinde çalıştıklarını
+ancak açıkladıklarında öğreniriz. Bu pekâlâ iş sırasında olabilir. Haydutlardan biri, atölyede haftalarca
+uğraştığı tuhaf düzeneği birden çıkarıverir. Oyuncu da dahil herkes ne olduğunu o anda öğrenir.
+
+### Atölyede, kütüphanede veya laboratuvarda gece mesaisi
+
+Haydut bir mola faaliyetiyle şu sahalardan birinde _icat zarı_ biriktirebilir.
+
+- Adi
+- Cereyani
+- Simyevi
+- Büyülü
+
+Oyuncu alanı seçer ve uygun bir hareket zarı atar (Tahlil, Tertibat, Keşif gibi).
+Sonuç, o sahada kaç icat zarı biriktireceğini belirler. Uzun vadeli bir projenin saatini
+ilerletmek gibi, sadece saatin ne için olduğunu henüz bilmeyiz.
+
+- **1-3:** 1 icat zarı biriktirin
+- **4-5:** 2 icat zarı biriktirin
+- **6:** 3 icat zarı biriktirin
+- **6+6:** 5 icat zarı biriktirin
+- _Tayfada atölye takviyesi varsa:_ Bir icat zarı daha biriktirin
+
+Biriken icat zarlarını sahalarına göre kaydedin. Sonra lazım olacaklar.
+Haydutlar ister kendi zarlarını ayrı ayrı tutar, ister bütün tayfa için ortak bir havuz tutar.
+İcat çıkarmak ortaklaşa yapılabilir.
+
+### Demek bununla uğraşıyormuşsun
+
+Haydut, bunca saati neye harcadığını açıklamaya karar verdiğinde işin aslı ortaya çıkar.
+Bunu oyunun herhangi bir anında, işin ortasında bile yapabilir. (Hatta özellikle işin ortasında.
+Zaten bu hususi kuralın maksadı bu.)
+
+Açıklama sırasında kitaptaki soruların yerine şu adımları izleyin.
+
+1. Oyun yöneticisi “Bu ne tür bir icat, ne işe yarıyor?” diye sorar. Oyuncu cevaplar.
+   İcat adi, simyevi, büyülü veya cereyani olabilir. Türü, zarların
+   hangi icat zarı havuzundan alınacağını belirler.
+2. Oyuncu “Bunu şimdiye kadar niye kimse icat etmemiş?” diye sorar. Oyun yöneticisi
+   bir iki kusur söyler.
+3. Oyuncu biriktirdiği icat zarlarından dilediği kadarını alır. Oyun yöneticisinin seçeceği
+   ek kusurlar karşılığında avanta zar isteyebilir.
+4. Oyuncu tüm zarları atar ve aşağıdaki gibi dağıtır. İcat böylece belirlenir ve yanında
+   bedelsiz bir prototip gelir. Oyuncu daha fazlasını isterse her zamanki gibi imal eder.
+
+#### Zarları dağıtmak
+
+Oyuncu attığı zarları icadın çeşitli hususlarına dağıtır. Atanan zarlar **Cesamet** tablosuna
+(Blades in the Dark, s. 221) karşılık gelir. Oyuncu en azından tablodaki altı husus için karar
+verir. Bunlar **satıh, nisbet, süre, menzil, nitelik ve kuvvettir**. Kusurları hafifletmek için onlara
+da zar ayırabilir. İcadın birden fazla işlevi varsa oyun yöneticisi ikincil işlevler için ek hususlar
+isteyebilir.
+
+Özelliklere atanan zarlar Cesamet tablosunda şöyle karşılık bulur.
+
+- **Zar yok:** Cesamet 0
+- **1-3:** Cesamet 1
+- **4-5:** Cesamet 2
+- **6:** Cesamet 3
+- **Fazladan bir 6:** Cesamet +1
+
+Oyuncu aşağıdaki gibi kusurlara da zar atayabilir.
+
+#### Kusurlar
+
+Atanan zarlar, parantezdeki kusur seviyelerine sırayla karşılık gelir.
+_(Zar yok/1-3/4-5/6/6+6)_ Kritik netice genellikle kusuru tamamen ortadan kaldırır.
+
+- **Karmaşık:** İcadı _(5/4/3/2/1) safhada_ imal etmeniz gerekir. Her safha bir mola faaliyeti
+  ve bir imalat zarı gerektirir.
+- **Bariz:** Bu icat dikkat çeker. Bir işte kaç kez kullanılırsa kullanılsın
+  _(4/3/2/1) hararet_ alın.
+- **Gürültülü:** Bu icat kullanıldığı anda fark edilir. Her çalıştırıldığında uygun bir alarm
+  saatinde _(5/3/2/1/0) dilim_ işaretleyin.
+- **Harcanabilir:** Bu icat, ikmal edilmesi ya da yeniden imal edilmesi gerekene kadar
+  _(1/2/3/6/12) kez_ kullanılabilir.
+- **Pahalı:** İmalat için _(4/3/2/1/0) mangır_ değerinde pahalı eşya veya malzeme gerekir.
+- **İstikrarsız:** İcadı kullandığınızda ne kadar iyi çalıştığını görmek için _(0,1,2,3,X) zarla_
+  kısmet zarı atın. 6 gelirse beklendiği gibi çalışır, 4-5 gelirse cesameti düşer,
+  1-3 gelirse fiyaskoyla sonuçlanır.
+- **Tehlikeli:** İcat, kullanıcıya oyun yöneticisinin belirlediği tehlikeli veya sıkıntılı bir yan etkiyle
+  _(4/3/2/1/0). seviye hasar_ verir. Yan etki mukavemet edilebilir bir bedeldir.
+- **Ağır:** Bu icat hacimlidir ve taşınması zordur. _(2+2/3/2/1/0) yük_ tutar.
+  (2+2, tek kişinin taşıyamayacağı anlamına gelir. İki kişi parçaları taşıyıp kullanmadan önce
+  birleştirmelidir. Ya da el arabası, mavna gibi bir vasıta kullanın.)
+
+#### İcat hünerleri
+
+- **Simyager (Sülük):** _Simyevi_ özellikleri olan bir şey **icat ederken** simyevi icat zarlarını attıktan
+  sonra bazılarını tutup kalanını havuzuna geri koyabilir, istersen havuzdan birkaç zar daha alıp
+  atabilirsin. Bir _simyevi_ icadı **imal ederken** +1 zar al. Bu hüneri edindiğinde
+  _6 simyevi icat zarı_ biriktir.
+
+- **Cihaz ustası (Sülük):** _Cereyani_ özellikleri olan bir şey **icat ederken** cereyani icat zarlarını
+  attıktan sonra bazılarını tutup kalanını havuzuna geri koyabilir, istersen havuzdan birkaç zar daha
+  alıp atabilirsin. Bir _cereyani_ icadı **imal ederken** +1 zar al. Bu hüneri edindiğinde
+  _6 cereyani icat zarı_ biriktir.
+
+- **Acayip usuller (Fısıltı):** _Büyülü_ özellikleri olan bir şey **icat ederken** esrar icat zarlarını
+  attıktan sonra bazılarını tutup kalanını havuzuna geri koyabilir, istersen havuzdan birkaç zar daha
+  alıp atabilirsin. Bir _büyülü_ icadı **imal ederken** +1 zar al. Bu hüneri edindiğinde
+  _6 büyülü icat zarı_ biriktir.
+
+### İmalat
+
+Bilinen bir icadı imal etmek için bir **mola faaliyeti** harcayıp **Tertibat** zarı atın.
+Tayfada **atölye** takviyesi varsa +1 zar alın. Netice, üretilen şeyin taslağa ne kadar uyduğunu
+gösterir. Neticeyi yükseltmek için seviye başına 1 mangır harcayabilirsiniz.
+
+- **1-3:** Oyun yöneticisi, 4-5 atanmış gibi yeni bir kusur ekler ya da mevcut bir kusuru
+  iki basamak ağırlaştırır.
+- **4-5:** Oyun yöneticisi, 6 atanmış gibi yeni bir kusur ekler ya da mevcut bir kusuru
+  bir basamak ağırlaştırır.
+- **6:** Tıpatıp aynısı çıkar.
+- **Fazladan bir 6:** Aklınıza parlak bir fikir geldi. İlgili sahada bir icat zarı biriktirin.
