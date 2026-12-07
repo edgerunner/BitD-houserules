@@ -268,8 +268,8 @@ At reveal time, go through these steps instead of the questions in the book:
 1. GM asks: “What type of creation is it and what does it do?” Player answers. A
    creation might be mundane, alchemical, arcane, or spark-craft. This determines
    the pool of invention dice this will pull from.
-2. Player asks: "Why hasn't anyone invented this yet?". The GM answers with a drawback
-   or two.
+2. Player asks: "Why hasn't anyone invented this yet?". The GM answers with 3-5 aspects
+   and a drawback or two.
 3. The player grabs any number of dice from their banked invention dice. They may
    ask for bonus dice in exchange for extra drawbacks the GM will put forward.
 4. The player rolls all the dice, and proceeds in assigning them as below. That's
@@ -280,9 +280,21 @@ At reveal time, go through these steps instead of the questions in the book:
 
 Once the player has a number of rolled dice, they proceed in assigning them to the various
 aspects of the invention. The assignments correspond to the **Magnitude** table (Blades in the
-Dark page 221). The player should decide for at least the 6 aspects in that table; Area, scale,
-duration, range, quality and force. The player could also assign dice to drawbacks to mitigate them.
-If the invention does multiple things, the GM can ask for extra aspects for the secondary functions.
+Dark page 221). The player should assign dice to the aspects the GM has named in step 2. The
+player could also assign dice to drawbacks to mitigate them. If the invention does multiple
+things, the GM can ask for extra aspects for the secondary functions.
+
+#### Aspects
+
+The GM chooses 3-5 of these aspects to define, based on what needs to be known to fulfill the
+function of the invention. The inventing player then determines their magnitude by assigning dice.
+
+- **Area:** It affects everything within the given area
+- **Scale:** It can affect so many people
+- **Duration:** The effect lasts that long
+- **Range:** It can apply its effect to a target that far
+- **Quality:** It can overcome a hurdle of that tier
+- **Force:** It can project such force, or deal that damage
 
 With the aspects, the assigned dice correspond as below to the magnitude table.
 
@@ -291,8 +303,6 @@ With the aspects, the assigned dice correspond as below to the magnitude table.
 - **4-5:** Magnitude 2
 - **6:** Magnitude 3
 - **An extra 6:** Magnitude +1
-
-The player may also assign dice to drawbacks as below.
 
 #### Drawbacks
 
@@ -311,6 +321,8 @@ drawback altogether.
   when it is crafted.
 - **Unreliable:** When you use the item, make a fortune roll with _(0,1,2,3,X) dice_ to see how
   well it performs. 6: as expected, 4-5: reduced magnitude, 1-3: fizzles out.
+- **Inaccurate:** When you use the item, make a fortune roll with _(0,1,2,3,X) dice_ to see if
+  it can hit its target. 6: expected target, 4-5: random adjacent, 1-3: totally random. GM picks.
 - **Volatile:** The item produces a dangerous or troublesome side-effect as _level (4/3/2/1/0) harm_
   for the user, specified by the GM. A side-effect is a consequence, and may be resisted.
 - **Heavy:** This item is bulky and difficult to transport. It occupies _(2+2/3/2/1/0) load_
@@ -336,7 +348,7 @@ drawback altogether.
 
 ### Crafting
 
-To craft a known invention, spend one **downtime activity** to make a **Tinker** roll.v Take +1d
+To craft a known invention, spend one **downtime activity** to make a **Tinker** roll. Take +1d
 if the crew has the **workshop** upgrade. The outcome describes how well the actual product matches
 the blueprint. You can spend coin 1:1 to bump the result level up.
 
