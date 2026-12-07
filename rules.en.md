@@ -307,7 +307,7 @@ With the aspects, the assigned dice correspond as below to the magnitude table.
 #### Drawbacks
 
 The assigned dice correspond to the level of the drawback in parantheses.
-_(No dice/1-3/4-5/6/6+6)_ A critical usually corresponds to eliminating the
+_(No dice/1-3/4-5/6/6+6)_ A critical usually corresponds to eliminating (X) the
 drawback altogether.
 
 - **Complex:** You’ll have to create it in _(5/4/3/2/1) stages_; One downtime activity
@@ -319,6 +319,9 @@ drawback altogether.
 - **Consumable:** This creation has _(1/2/3/6/12)_ uses before it needs to be replenished/rebuilt.
 - **Expensive:** This creation requires expensive items or materials worth _(4/3/2/1/0) coin_
   when it is crafted.
+- **Rare:** The invention requres a rare component, material or ingredient. When you craft the item,
+  make a fortune roll with _(0,1,2,3,X) dice_ to find out if it's available. 6: it is, 4-5: an inferior
+  alternative with an extra drawback (GM says what), 1-3: nowhere to be found.
 - **Unreliable:** When you use the item, make a fortune roll with _(0,1,2,3,X) dice_ to see how
   well it performs. 6: as expected, 4-5: reduced magnitude, 1-3: fizzles out.
 - **Inaccurate:** When you use the item, make a fortune roll with _(0,1,2,3,X) dice_ to see if
