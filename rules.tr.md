@@ -246,7 +246,7 @@ Haydut bir mola faaliyetiyle şu sahalardan birinde _icat zarı_ biriktirebilir.
 - Adi
 - Cereyani
 - Simyevi
-- Büyülü
+- Efsunlu
 
 Oyuncu alanı seçer ve uygun bir hareket zarı atar (Tahlil, Tertibat, Keşif gibi).
 Sonuç, o sahada kaç icat zarı biriktireceğini belirler. Uzun vadeli bir projenin saatini
@@ -271,7 +271,7 @@ Zaten bu özel kuralın maksadı bu.)
 Açıklama sırasında kitaptaki soruların yerine şu adımları izleyin.
 
 1. Oyun yöneticisi “Bu ne tür bir icat, ne işe yarıyor?” diye sorar. Oyuncu cevaplar.
-   İcat adi, simyevi, büyülü veya cereyani olabilir. Türü, zarların
+   İcat adi, simyevi, efsunlu veya cereyani olabilir. Türü, zarların
    hangi icat zarı havuzundan alınacağını belirler.
 2. Oyuncu “Bunu şimdiye kadar niye kimse icat etmemiş?” diye sorar. Oyun yöneticisi
    bir iki kusur söyler.
@@ -333,10 +333,10 @@ _(Zar yok/1-3/4-5/6/6+6)_ Kritik netice genellikle kusuru tamamen ortadan kaldı
   alıp atabilirsin. Bir _cereyani_ icadı **imal ederken** +1 zar al. Bu hüneri edindiğinde
   _6 cereyani icat zarı_ biriktir.
 
-- **Acayip usuller (Fısıltı):** _Büyülü_ özellikleri olan bir şey **icat ederken** büyülü icat zarlarını
+- **Acayip usuller (Fısıltı):** _Efsunlu_ özellikleri olan bir şey **icat ederken** esrar icat zarlarını
   attıktan sonra bazılarını tutup kalanını havuzuna geri koyabilir, istersen havuzdan birkaç zar daha
-  alıp atabilirsin. Bir _büyülü_ icadı **imal ederken** +1 zar al. Bu hüneri edindiğinde
-  _6 büyülü icat zarı_ biriktir.
+  alıp atabilirsin. Bir _efsunlu_ icadı **imal ederken** +1 zar al. Bu hüneri edindiğinde
+  _6 efsunlu icat zarı_ biriktir.
 
 ### İmalat
 

@@ -12,6 +12,14 @@ terimlerin çeviri sözlüğü bulunur.
 | Swindler               | Üçkağıtçı    | Liquidating stash kuralındaki kaypak hüneri    |
 | Agent                  | Aracı        | Liquidating stash kuralındaki simsar istikhakı |
 
+### İcat türleri
+
+| İngilizce   | Türkçe   | Açıklamalar                                 |
+| ----------- | -------- | ------------------------------------------- |
+| Spark-craft | Cereyani | elektroplazmik teknoloji cihazları          |
+| Alchemical  | Simyevi  | özel maddeler, zehirler, yağlar, tozlar vb. |
+| Arcane      | Efsunlu  | büyü benzeri doğaüstü güçler içeren edevat  |
+
 ## Özel isimler
 
 Bu isimler çevrilmez, olduğu gibi aktarılır. Okunuşuna göre kesme işareti ile ek alır.
