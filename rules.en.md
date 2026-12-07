@@ -346,3 +346,13 @@ the blueprint. You can spend coin 1:1 to bump the result level up.
   or worsens an existing one by one step.
 - **6:** Exactly as the blueprint.
 - **An extra 6:** You just had a spark of inventiveness. Bank an invention die of the matching field.
+
+## Upgrade projects
+
+Crew upgrades no longer come as advancements from the crew XP track. To acquire an upgrade, start
+a long-term project clock. An 8-segment clock seems good for filling any one dot of an upgrade.
+(But feel free to modify the clock size to pace your own game). Any crew member may pitch in
+with a downtime activity, as with a long-term project.
+
+The exception is cohorts. You must fill the crew XP track and advance to acquire a cohort proper.
+Special Abilities are also still gained with a crew advance, no change there.
