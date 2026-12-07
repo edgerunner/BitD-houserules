@@ -274,7 +274,7 @@ Açıklama sırasında kitaptaki soruların yerine şu adımları izleyin.
    İcat adi, simyevi, efsunlu veya cereyani olabilir. Türü, zarların
    hangi icat zarı havuzundan alınacağını belirler.
 2. Oyuncu “Bunu şimdiye kadar niye kimse icat etmemiş?” diye sorar. Oyun yöneticisi
-   bir iki kusur söyler.
+   3-5 husus ve bir iki kusur söyler.
 3. Oyuncu biriktirdiği icat zarlarından dilediği kadarını alır. Oyun yöneticisinin seçeceği
    ek kusurlar karşılığında avanta zar isteyebilir.
 4. Oyuncu tüm zarları atar ve aşağıdaki gibi dağıtır. İcat böylece belirlenir ve yanında
@@ -283,12 +283,23 @@ Açıklama sırasında kitaptaki soruların yerine şu adımları izleyin.
 #### Zarları dağıtmak
 
 Oyuncu attığı zarları icadın çeşitli hususlarına dağıtır. Atanan zarlar **Cesamet** tablosuna
-(Blades in the Dark, s. 221) karşılık gelir. Oyuncu en azından tablodaki altı husus için karar
-verir. Bunlar **satıh, nisbet, süre, menzil, nitelik ve kuvvettir**. Kusurları hafifletmek için onlara
-da zar ayırabilir. İcadın birden fazla işlevi varsa oyun yöneticisi ikincil işlevler için ek hususlar
-isteyebilir.
+(Blades in the Dark, s. 221) karşılık gelir. Oyuncu, oyun yöneticisinin 2. adımda saydığı hususlara
+zar atar. Kusurları hafifletmek için onlara da zar ayırabilir. İcadın birden fazla işlevi varsa
+oyun yöneticisi ikincil işlevler için ek hususlar isteyebilir.
 
-Özelliklere atanan zarlar Cesamet tablosunda şöyle karşılık bulur.
+#### Hususlar
+
+Oyun yöneticisi, icadın işlevini yerine getirmesi için bilinmesi gerekenlere göre aşağıdaki
+hususlardan 3-5 tanesini seçer. İcadı yapan oyuncu, zarları atayarak bunların cesametini belirler.
+
+- **Satıh:** Belirtilen alan içindeki her şeye tesir eder.
+- **Nisbet:** Belirtilen sayıda kişiye tesir edebilir.
+- **Süre:** Tesir belirtilen süre boyunca devam eder.
+- **Menzil:** Belirtilen uzaklıktaki bir hedefe tesir edebilir.
+- **Nitelik:** Belirtilen kademedeki bir engeli aşabilir.
+- **Kuvvet:** Belirtilen kuvveti uygulayabilir ya da o miktarda hasar verebilir.
+
+Hususlara atanan zarlar Cesamet tablosunda şöyle karşılık bulur.
 
 - **Zar yok:** Cesamet 0
 - **1-3:** Cesamet 1
@@ -296,12 +307,10 @@ isteyebilir.
 - **6:** Cesamet 3
 - **Fazladan bir 6:** Cesamet +1
 
-Oyuncu aşağıdaki gibi kusurlara da zar atayabilir.
-
 #### Kusurlar
 
 Atanan zarlar, parantezdeki kusur seviyelerine sırayla karşılık gelir.
-_(Zar yok/1-3/4-5/6/6+6)_ Kritik netice genellikle kusuru tamamen ortadan kaldırır.
+_(Zar yok/1-3/4-5/6/6+6)_ Kritik netice genellikle kusuru tamamen ortadan kaldırır (X).
 
 - **Karmaşık:** İcadı _(5/4/3/2/1) safhada_ imal etmeniz gerekir. Her safha bir mola faaliyeti
   ve bir imalat zarı gerektirir.
@@ -312,9 +321,16 @@ _(Zar yok/1-3/4-5/6/6+6)_ Kritik netice genellikle kusuru tamamen ortadan kaldı
 - **Harcanabilir:** Bu icat, ikmal edilmesi ya da yeniden imal edilmesi gerekene kadar
   _(1/2/3/6/12) kez_ kullanılabilir.
 - **Pahalı:** İmalat için _(4/3/2/1/0) mangır_ değerinde pahalı eşya veya malzeme gerekir.
+- **Nadir:** İcat nadir bir parça, malzeme ya da bileşen gerektirir. İmalat sırasında bunu bulup
+  bulamayacağınızı görmek için _(0,1,2,3,X) zarla_ kısmet zarı atın. 6 gelirse bulursunuz, 4-5
+  gelirse ek bir kusuru olan daha düşük nitelikli bir muadil bulursunuz (kusuru oyun yöneticisi
+  belirler), 1-3 gelirse hiçbir yerde bulamazsınız.
 - **İstikrarsız:** İcadı kullandığınızda ne kadar iyi çalıştığını görmek için _(0,1,2,3,X) zarla_
   kısmet zarı atın. 6 gelirse beklendiği gibi çalışır, 4-5 gelirse cesameti düşer,
   1-3 gelirse fiyaskoyla sonuçlanır.
+- **İsabetsiz:** İcadı kullandığınızda hedefi vurup vuramayacağını görmek için _(0,1,2,3,X) zarla_
+  kısmet zarı atın. 6 gelirse amaçlanan hedefi, 4-5 gelirse bitişikteki rastgele bir hedefi,
+  1-3 gelirse bütünüyle rastgele bir hedefi vurur. Hedefi oyun yöneticisi seçer.
 - **Tehlikeli:** İcat, kullanıcıya oyun yöneticisinin belirlediği tehlikeli veya sıkıntılı bir yan etkiyle
   _(4/3/2/1/0). seviye hasar_ verir. Yan etki mukavemet edilebilir bir bedeldir.
 - **Ağır:** Bu icat hacimlidir ve taşınması zordur. _(2+2/3/2/1/0) yük_ tutar.
@@ -350,3 +366,22 @@ gösterir. Neticeyi yükseltmek için seviye başına 1 mangır harcayabilirsini
   bir basamak ağırlaştırır.
 - **6:** Tıpatıp aynısı çıkar.
 - **Fazladan bir 6:** Aklınıza parlak bir fikir geldi. İlgili sahada bir icat zarı biriktirin.
+
+### Mevcut bir eşyayı iyileştirmek
+
+Mevcut bir eşyanın bir hususunu iyileştirmek ya da bir kusurunu daha da hafifletmek istediğinizde
+icat ederken izlediğiniz adımları uygulayın ve yalnızca seçtiğiniz hususa ya da kusura yeniden zar
+atayın. Oyun yöneticisi karşılığında başka bir hususa ya da kusura da yeniden zar atamanızı isteyebilir.
+
+Zarı yeniden atarken önceki cesameti hesaba katmayın. Seçtiğiniz hususu ya da kusuru baştan
+belirliyorsunuz. Hâlihazırda iyi olan bir şeyi iyileştirmek elbette daha zor.
+
+## Takviye projeleri
+
+Tayfa takviyeleri artık tayfanın tecrübe çizelgesindeki ilerlemelerle edinilmiyor. Takviye edinmek
+için bir uzun vadeli proje saati başlatın. Bir takviyenin tek kutusunu doldurmak için 8 dilimli
+bir saat uygun görünüyor. (Saatin boyutunu oyununuzun temposuna göre değiştirebilirsiniz.) Her
+tayfa üyesi, uzun vadeli projelerde olduğu gibi, bir mola faaliyetiyle katkıda bulunabilir.
+
+Avaneler istisnadır. Avane edinmek için tayfanın tecrübe çizelgesini doldurup ilerleme kazanmanız
+gerekir. Hünerler de eskisi gibi tayfanın ilerlemesiyle edinilir.
