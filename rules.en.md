@@ -359,6 +359,15 @@ the blueprint. You can spend coin 1:1 to bump the result level up.
 - **6:** Exactly as the blueprint.
 - **An extra 6:** You just had a spark of inventiveness. Bank an invention die of the matching field.
 
+### Improving an existing item
+
+When you want to improve an aspect of an existing item or mitigate one of its drawbacks further down,
+proceed as you're inventing it, but instead of assigning dice to all its aspects and drawbacks, just
+reassign to the chosen one. The GM may also ask you to reassign another aspect or drawback as a tradeoff.
+
+This is a reassignment. Ignore the previous magnitude it had. You're redoing it. Yes, it is harder
+to improve something if it's already good.
+
 ## Upgrade projects
 
 Crew upgrades no longer come as advancements from the crew XP track. To acquire an upgrade, start
