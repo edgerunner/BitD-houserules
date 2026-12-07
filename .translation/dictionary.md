@@ -45,7 +45,7 @@
 | Background      | Mazi            | Karakterin geçmişte ne olduğu |
 | Look            | Eşkâl           | Karakterin fizikî tasviri |
 | Tier            | Kademe          | Bir camianın veya nesnenin seviyesi |
-| Potency         | Kudret          | Kabiliyetlerden, şartlardan ve teçhizattan gelen  avantaj |
+| Potency         | Kudret          | Kabiliyet, şartlar ve teçhizattan gelen avantaj |
 | Scale           | Nisbet          | Boyut farkından gelen kritik avantaj |
 | Hold            | Hakimiyet       | Bir camianın bulunduğu kademeye tutunma seviyesi |
 | Push (yourself) | Gayret (et)     | Bir oyuncunun buhran alma pahasına zarını zorlaması |
@@ -77,6 +77,9 @@
 | Trait           | Meziyet         | Ruh vesikalarının hünerleri |
 | Undead          | Nâmevta         | Canlandırılmış ölü |
 | Scoundrel       | Haydut          | Oyuncu karakteri |
+| Crafting        | İmalat          | Bilinen cihaz, düzenek, simyevi madde vb. üretimi |
+| Invention       | İcat            | Yeni cihaz, düzenek, simyevi madde vb. tasarımı |
+| Magnitude       | Cesamet         | Farklı boyuttaki etkilerin karşılaştırması |
 
 ### Hareketler (Actions)
 

@@ -35,7 +35,7 @@ camiaların saatleri için atarım. Onlar ne kadar çok şey yaparsa diğer cami
 o kadar çok çalışır. (4 kişilik bir tayfayla, klasik bir molaya denk faaliyetlerin ardından
 camialar arasında paylaştırıp atabileceğim 8 zar birikir.)
 
-## Camiа saatlerinin kademeye göre ilerlemesi
+## Camia saatlerinin kademeye göre ilerlemesi
 
 Oturumlar arasında camialar için zar atarken kademeleri kadar zar atarım. Sonra her bir
 saatlerine bir zar tahsis ederim. Yüksek kademeli camiaların daha çok seçeneği olur (ilerlemesini
@@ -103,7 +103,7 @@ adı önemli değil. Asıl fikir, saati doldurmanın başlıca yolunun eziyet ç
 
 Oyunculardan, hasarlarının etkileri geçerli olabilecek her durumda bunları oyuna katmaları beklenir. Bunu
 yaptıklarında iki şey olur. Önce hemen bir tecrübe puanı kazanırlar; ister vesika çizelgesine,
-ister ilgili vasıf çizelgesine, seçim onların. Sonra eziyet saatinde, az önce oyuna kattıkları
+ister ilgili vasıf çizelgesine, seçim onların. Sonra Eziyet saatinde, az önce oyuna kattıkları
 hasar etkisinin seviyesine eşit sayıda dilim işaretlerler.
 
 Eziyet saati dolduğunda haydut, her zamanki gibi molada zaafına kapılabilir.
@@ -167,8 +167,8 @@ tayfanın mangırını kullanmak normal şartlarda mümkün değildir.
 #### Borç yiğidin kamçısı
 
 Mangırla mukavemet gösteren bir haydut eğer zarında attığı mangırı ödeyemezse borçlanmış sayılır.
-Bu şekilde edinilen borç, bir çeşit geçici kabus gibidir. Kabus boşluklarından birini işgal eder.
-Haydut borcu yüzünden sıkıntı çektiğinde tecrübe puanı kazandırır. Eğer kabus yazacak yer kalmadıysa
+Bu şekilde edinilen borç, bir çeşit geçici kâbus gibidir. Kâbus boşluklarından birini işgal eder.
+Haydut borcu yüzünden sıkıntı çektiğinde tecrübe puanı kazandırır. Eğer kâbus yazacak yer kalmadıysa
 haydudu erken emekliliğe zorlar. Borçlu olunan mangırın bir fazlasını ödeyince geçer.
 
 ## İş başa düşünce belli olur
@@ -246,7 +246,7 @@ Haydut bir mola faaliyetiyle şu sahalardan birinde _icat zarı_ biriktirebilir.
 - Adi
 - Cereyani
 - Simyevi
-- Büyülü
+- Efsunlu
 
 Oyuncu alanı seçer ve uygun bir hareket zarı atar (Tahlil, Tertibat, Keşif gibi).
 Sonuç, o sahada kaç icat zarı biriktireceğini belirler. Uzun vadeli bir projenin saatini
@@ -266,12 +266,12 @@ Haydutlar ister kendi zarlarını ayrı ayrı tutar, ister bütün tayfa için o
 
 Haydut, bunca saati neye harcadığını açıklamaya karar verdiğinde işin aslı ortaya çıkar.
 Bunu oyunun herhangi bir anında, işin ortasında bile yapabilir. (Hatta özellikle işin ortasında.
-Zaten bu hususi kuralın maksadı bu.)
+Zaten bu özel kuralın maksadı bu.)
 
 Açıklama sırasında kitaptaki soruların yerine şu adımları izleyin.
 
 1. Oyun yöneticisi “Bu ne tür bir icat, ne işe yarıyor?” diye sorar. Oyuncu cevaplar.
-   İcat adi, simyevi, büyülü veya cereyani olabilir. Türü, zarların
+   İcat adi, simyevi, efsunlu veya cereyani olabilir. Türü, zarların
    hangi icat zarı havuzundan alınacağını belirler.
 2. Oyuncu “Bunu şimdiye kadar niye kimse icat etmemiş?” diye sorar. Oyun yöneticisi
    bir iki kusur söyler.
@@ -333,10 +333,10 @@ _(Zar yok/1-3/4-5/6/6+6)_ Kritik netice genellikle kusuru tamamen ortadan kaldı
   alıp atabilirsin. Bir _cereyani_ icadı **imal ederken** +1 zar al. Bu hüneri edindiğinde
   _6 cereyani icat zarı_ biriktir.
 
-- **Acayip usuller (Fısıltı):** _Büyülü_ özellikleri olan bir şey **icat ederken** esrar icat zarlarını
+- **Acayip usuller (Fısıltı):** _Efsunlu_ özellikleri olan bir şey **icat ederken** esrar icat zarlarını
   attıktan sonra bazılarını tutup kalanını havuzuna geri koyabilir, istersen havuzdan birkaç zar daha
-  alıp atabilirsin. Bir _büyülü_ icadı **imal ederken** +1 zar al. Bu hüneri edindiğinde
-  _6 büyülü icat zarı_ biriktir.
+  alıp atabilirsin. Bir _efsunlu_ icadı **imal ederken** +1 zar al. Bu hüneri edindiğinde
+  _6 efsunlu icat zarı_ biriktir.
 
 ### İmalat
 
