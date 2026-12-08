@@ -329,8 +329,8 @@ _(Zar yok/1-3/4-5/6/6+6)_ Kritik netice genellikle kusuru tamamen ortadan kaldı
   kısmet zarı atın. 6 gelirse beklendiği gibi çalışır, 4-5 gelirse cesameti düşer,
   1-3 gelirse fiyaskoyla sonuçlanır.
 - **İsabetsiz:** İcadı kullandığınızda hedefi vurup vuramayacağını görmek için _(0,1,2,3,X) zarla_
-  kısmet zarı atın. 6 gelirse amaçlanan hedefi, 4-5 gelirse bitişikteki rastgele bir hedefi,
-  1-3 gelirse bütünüyle rastgele bir hedefi vurur. Hedefi oyun yöneticisi seçer.
+  kısmet zarı atın. 6 gelirse sadece amaçlanan hedefi, 4-5 gelirse ayrıca rastgele bir hedefi,
+  1-3 gelirse sadece rastgele bir hedefi vurur. Rastgele hedefi oyun yöneticisi seçer.
 - **Tehlikeli:** İcat, kullanıcıya oyun yöneticisinin belirlediği tehlikeli veya sıkıntılı bir yan etkiyle
   _(4/3/2/1/0). seviye hasar_ verir. Yan etki mukavemet edilebilir bir bedeldir.
 - **Ağır:** Bu icat hacimlidir ve taşınması zordur. _(2+2/3/2/1/0) yük_ tutar.

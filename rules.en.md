@@ -325,7 +325,7 @@ drawback altogether.
 - **Unreliable:** When you use the item, make a fortune roll with _(0,1,2,3,X) dice_ to see how
   well it performs. 6: as expected, 4-5: reduced magnitude, 1-3: fizzles out.
 - **Inaccurate:** When you use the item, make a fortune roll with _(0,1,2,3,X) dice_ to see if
-  it can hit its target. 6: expected target, 4-5: random adjacent, 1-3: totally random. GM picks.
+  it can hit its target. 6: expected target, 4-5: expected + random, 1-3: only random. GM picks random.
 - **Volatile:** The item produces a dangerous or troublesome side-effect as _level (4/3/2/1/0) harm_
   for the user, specified by the GM. A side-effect is a consequence, and may be resisted.
 - **Heavy:** This item is bulky and difficult to transport. It occupies _(2+2/3/2/1/0) load_
