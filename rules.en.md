@@ -30,6 +30,9 @@ Every time they do so, I bank a die. Then I use the banked die to roll for other
 The more they do stuff, the more other factions work behind the scenes. (with a crew of 4, this gives
 me 8 dice to split between factions and roll after the equivalent of a classic downtime)
 
+If the crew is at war with any faction, I bank two dice per downtime action instead of one. This
+represents the extra time and effort they must take to avoid their enemy while doing the activity.
+
 ## Tier-based faction clock advancement
 
 When I roll for the factions between sessions, I roll their tier. Then I assign one die to each one
