@@ -335,6 +335,12 @@ drawback altogether.
 - **Heavy:** This item is bulky and difficult to transport. It occupies _(2+2/3/2/1/0) load_
   (2+2 means that a single person can't carry it. Two people must carry the parts and reassemble
   it before using. Or use a cart, barge etc.)
+- **Limiting:** This item is an inferior version that limits what you can do with it. No matter
+  what your action rating or bonus dice are, you can at most roll _(0,1,2,3,5) dice_ when using it.
+- **Difficult:** This item requires significant training to use properly. Anyone wishing to use it
+  must first complete a long-term training project clock with _(12,8,6,4,X) segments_ before they
+  can do so safely. Anyone attempting to use it without training starts at zero effect and a
+  desperate position.
 
 #### Invention abilities
 
