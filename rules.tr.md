@@ -35,6 +35,9 @@ camiaların saatleri için atarım. Onlar ne kadar çok şey yaparsa diğer cami
 o kadar çok çalışır. (4 kişilik bir tayfayla, klasik bir molaya denk faaliyetlerin ardından
 camialar arasında paylaştırıp atabileceğim 8 zar birikir.)
 
+Tayfa herhangi bir camiayla savaştaysa her mola faaliyeti için bir yerine iki zar ayırırım.
+Bu, faaliyet sırasında düşmandan sakınmak için harcadıkları fazladan zaman ve çabayı temsil eder.
+
 ## Camia saatlerinin kademeye göre ilerlemesi
 
 Oturumlar arasında camialar için zar atarken kademeleri kadar zar atarım. Sonra her bir
@@ -336,6 +339,12 @@ _(Zar yok/1-3/4-5/6/6+6)_ Kritik netice genellikle kusuru tamamen ortadan kaldı
 - **Ağır:** Bu icat hacimlidir ve taşınması zordur. _(2+2/3/2/1/0) yük_ tutar.
   (2+2, tek kişinin taşıyamayacağı anlamına gelir. İki kişi parçaları taşıyıp kullanmadan önce
   birleştirmelidir. Ya da el arabası, mavna gibi bir vasıta kullanın.)
+- **Kısıtlayıcı:** Bu icat, yapabileceklerinizi kısıtlayan düşük nitelikli bir muadildir.
+  Hareket puanınız ve avanta zarlarınız ne olursa olsun, kullanırken en fazla _(0,1,2,3,5) zar_
+  atabilirsiniz.
+- **Zor:** Bu icadı hakkıyla kullanmak için sıkı bir eğitim gerekir. Güvenle kullanmak isteyen
+  herkes önce uzun vadeli bir eğitim projesinin _(12,8,6,4,X) dilimli_ saatini doldurmalıdır.
+  Eğitimsiz kullanmaya kalkışanlar nafile tesir ve vahim vaziyetle başlar.
 
 #### İcat hünerleri
 
@@ -385,3 +394,103 @@ tayfa üyesi, uzun vadeli projelerde olduğu gibi, bir mola faaliyetiyle katkıd
 
 Avaneler istisnadır. Avane edinmek için tayfanın tecrübe çizelgesini doldurup ilerleme kazanmanız
 gerekir. Hünerler de eskisi gibi tayfanın ilerlemesiyle edinilir.
+
+# Hakikat bir yerlerde
+
+> Bu kural, [İş başa düşünce belli olur](#i̇ş-başa-düşünce-belli-olur) kuralına bir alternatiftir.
+> İkisinden birini seçin. Birlikte kullanılmazlar.
+
+Bu kuralın maksadı, işten önce atılan _malumat toplama_ zarlarının sıkıcılığını azaltmak.
+Oyuncularımın çoğu hangi ihtimalleri hesaba katacaklarını, hangi soruları soracaklarını vb.
+tartışarak epey vakit harcıyor. Bu da oyun süremizin hatırı sayılır bir kısmını götürüyor.
+Bu usulün dikkati işin kendisine çekeceğini, beklenmedik gelişmelerle oyuncuları diken üstünde
+tutmak için bana bir bahane daha vereceğini umuyorum.
+
+Üstelik burada [Kandil sabaha dek yanar](#kandil-sabaha-dek-yanar) kuralındaki mekaniği
+başka bir yerde kullanıyoruz. Belki böylece uygulamada alışmanız gereken bir kural eksilir.
+
+Bu kuralla malumat toplamak bir mola faaliyeti olur. Bütün tayfa, iş sırasında kullanmak üzere
+_malumat zarı_ biriktirir. Bir binada _Keşif_ yapabilir, ağzından laf kaçırabilecek kimselerle
+_Muhabbet_ edebilir, kütüphanede _Tahlil_ yapabilirler. Kurguya uyduğu sürece her hareket olur.
+Belki ileride karşınıza çıkacak bir rakibin dövüş tarzını öğrenmek için onunla _Cenk_ edersiniz?
+
+Bu faaliyetle daha sonra atmak üzere aşağıdaki gibi _malumat zarı_ biriktirirsiniz.
+
+- **1-3:** 1 malumat zarı biriktirin
+- **4-5:** 2 malumat zarı biriktirin
+- **6:** 3 malumat zarı biriktirin
+- **6+6:** 5 malumat zarı biriktirin
+- _Muhbirler_ gibi istihkaklar ya da konuyla ilgisi olan bir dost veya ahbap, yeri geldiğinde
+  fazladan _malumat zarı_ sağlayabilir.
+
+Tayfa bir ya da birkaç avanesini de malumat toplamaya gönderebilir. Avaneler her zamanki gibi
+_nitelikleri_ kadar zar atar (çeteler için tayfanın kademesi, erbaplar için kademe+1) ve
+yukarıdaki gibi _malumat zarı_ getirirler.
+
+Sıradaki iş bir müşteri için yapılacaksa müşterinin başlangıçta havuza 1 + `<tayfanın müşteri nezdindeki itibarı>`
+zar kattığını varsayın. Tayfanın elinde bir koz varsa müşterinin ağzından daha fazlasını da
+alabilirler (yukarıdaki gibi bir hareket zarıyla).
+
+## Dananın kuyruğu kopunca
+
+İş sırasında bir haydut, daha önceki araştırmalarında edindiği ve o anki durumla ilgili bir
+malumatı ortaya atabilir. Henüz doğru olup olmadığını bilmiyoruz. Oyun yöneticisi bu malumatı,
+her biri ayrı ayrı doğru ya da yanlış çıkabilecek en küçük parçalarına ayırır. Haydudun kulağına
+gelen bir iki olumsuz husus da ekler. Toplamda açıklığa kavuşması gereken 3-5 husus olur.
+
+Sonra oyuncu ortak _malumat zarı_ havuzundan dilediği kadar zar alıp atar. Zar sayısı açıklığa
+kavuşacak hususların sayısından az da olabilir, çok da. Ardından oyuncu zarları aşağıdaki gibi
+hususlara dağıtır.
+
+Oyuncunun öne sürdüğü hususlar için
+
+- **Zar yok:** Kasıtlı olsun olmasın, edindiğiniz malumat sizi fena halde yanıltmış.
+  Bedelleriyle hemen yüzleşmeniz gerekir.
+- **1-3:** Edindiğiniz malumat yanlış. Bu yüzden şimdi daha kötü bir vaziyettesiniz.
+- **4-5:** Doğru ama bir pürüz var. Oyun yöneticisi, cevaba dayanarak harekete geçmeden önce
+  aşmanız gereken bir engeli açıklar.
+- **6:** Sağlam malumat. Hemen harekete geçebilirsiniz. Buna hazırlık için anlatacağınız
+  evveliyatların buhran bedeli sıfırdır.
+- **6+6:** 6 ile aynı, ayrıca vaziyetinizi veya tesirinizi iyileştirin.
+
+Oyun yöneticisinin açıkladığı olumsuz hususlar için
+
+- **Zar yok:** Olabilecek en kötü şekliyle doğru çıkar. Bedelleriyle hemen yüzleşmeniz gerekir.
+- **1-3:** Doğru çıkar ve önünüze ciddi bir engel dikilir. Yaptığınız işe devam edebilmek için
+  önce bu engeli aşmanız gerekir.
+- **4-5:** Ufak bir pürüz çıkar. Daha kötü bir vaziyeti ya da daha düşük bir tesiri kabul edip
+  (hangisi olacağını oyun yöneticisi söyler) devam edebilir, önce pürüzü giderebilir ya da
+  usulünüzü değiştirip etrafından dolanabilirsiniz.
+- **6:** Ya asılsız bir rivayetmiş ya da pireyi deve yapmışlar. Hiçbir sıkıntı yok.
+- **6+6:** 6 ile aynı, üstelik bunu kendi lehinize çevirebilirsiniz. Oyun yöneticisi
+  vaziyetinizi veya tesirinizi iyileştirir.
+
+> ### Örnek
+>
+> Tayfa rakip bir çetenin adamlarıyla karşı karşıya. Kaypak, buradaki en tehlikeli hergele
+> hakkında malumat edindiğini söylüyor. Adam falçata kullanmakta usta ve solak.
+>
+> Oyun yöneticisi bunu ikiye ayırıyor. Hergele "falçatalı" ve "solak". Bir de Kaypak'ın kulağına
+> bu hergelenin falçatasına Kalzehir sürmeyi sevdiğine dair bir rivayet geldiğini ekliyor.
+> Böylece zar atanması gereken üç husus oluyor.
+>
+> Kaypak havuzdan birkaç zar alıp atıyor. Sonra zarları yukarıdaki üç hususa dağıtıyor.
+>
+> - **Falçata 4, Solak 6, Zehir 5**: Evet, falçatalı hergele orada ama iki yanında birer çırağı var.
+>   Solak olduğu kesin. Pala buna hazırlandığını söylüyor. Buhran ödemeden solak bir dostuyla
+>   talim yaptığı bir evveliyat anlatıyor. Bu hazırlık +1 zar veriyor. Tayfa falçatalı hergeleyle
+>   Cenk etmeyi seçerse Kalzehir yüzünden vahim bir vaziyetle de baş etmek zorunda.
+>   Ya da adamı uzaktan taciz etmeyi deneyebilirler.
+> - **Falçata 6, Solak 3, Zehir 0**: Tayfa Falçatalı hergeleyi tanıyor, ondan kolayca sakınabilir
+>   ya da etrafından dolanabilir. Ama adam aslında solak değil. İki elini de pekâlâ kullanıyor.
+>   Karşısına çıkacak kişiyi bir sürpriz, yani daha kötü bir vaziyet bekliyor. Gelgelelim
+>   tayfanın duyduğu Kalzehir meraklısı bu adam değilmiş. O, kendi hâlinde görünen ama
+>   pek sinsi başka bir hergeleymiş. Az önce Pala'nın ön koluna bir kesik atıp kolunu uyuşturuverdi.
+>   (Pala her zamanki gibi buna mukavemet edebilir.)
+
+Tayfa, oyun yöneticisinin ortaya koyduğu hususların sayısından daha az zar atıp kalanını sonraya
+saklayabilir. Bu durumda bazı hususlara hiç zar ayıramayacaklar. Eh, o kadar da olsun.
+
+İşin sonunda kullanılmamış malumat zarları kaldıysa hepsini atın. Gelen her 6'yı bir sonraki işin
+malumat zarı havuzuna aktarabilirsiniz. Bilgi güçtür. En ufak malumat bile kritik bir anda işe
+yarayabilir.
