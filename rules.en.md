@@ -384,3 +384,105 @@ with a downtime activity, as with a long-term project.
 
 The exception is cohorts. You must fill the crew XP track and advance to acquire a cohort proper.
 Special Abilities are also still gained with a crew advance, no change there.
+
+# The truth is out there somewhere
+
+> This rule is an alternative to [You don't know until you do](#you-dont-know-until-you-do),
+> so either use this or that. They are not compatible.
+
+This rule is meant to reduce the tedium in pre-score _gather information_ rolls. Most of my
+players spend a lot of time discussing the angles to cover, what questions to ask etc. and
+that steals a sizable chunk of our game time. I'm hoping this approach will shift the focus to
+the score itself, and become another excuse to keep the players on their toes with unexpected
+twists.
+
+This is also the same mechanics from [Burning the hour of Silk oil](#burning-the-hour-of-silk-oil)
+applied to a different context, so maybe it's one less rule to get accustomed to in practice.
+
+With this rule, gathering information becomes a downtime activity, where the whole crew banks
+_information dice_ to be used later in the score. They may _survey_ a building, _consort_ with
+people that may divulge something, _strudy_ in the library etc. Any action works as long as
+it makse sense in the fiction. Maybe _skirmish_ with a future opponent to figure out their
+fighting style?
+
+This activity yields some _information dice_ as below, to be rolled later.
+
+- **1-3:** Bank 1 information dice
+- **4-5:** Bank 2 information dice
+- **6:** Bank 3 information dice
+- **6+6:** Bank 5 information dice
+- Claims like _Informants_, or a relevant friend/contact may provide extra
+  _information dice_ when relevant.
+
+The crew may also send out one or more of their cohorts to gather information. They roll their
+_quality_ as usual (crew tier for gangs, tier+1 for experts) and bring in _information dice_
+as above.
+
+If the upcoming score is for a client, assume they contribute 1 + `<crew's status with them>`
+dice into the pool to begin with. The crew may get them to divulge more (as above with an
+action roll) assuming there is some leverage.
+
+## Where the rubber meets the road
+
+During the score, a scoundrel may introduce a piece of information that they learned in their
+previous efforts that is relevant to the situation at hand. We don't know if it's true yet.
+The GM then breaks that into a number of atomic facts that may turn out to be true or not,
+and also adds a couple of adverse facts they learned about. About 3-5 points total that must
+be revealed.
+
+Then the player grabs a number of dice from their common pool of _information dice_, and rolls
+them. May be less or more than the points to be revealed. Then the player proceeds in assigning
+dice to each of the points as below.
+
+For the facts they stated;
+
+- **No dice:** Whatever you learned turns out to be very much misleading, intentional or not.
+  You must face the consequences right now.
+- **1-3:** Whatever you learned isn't right. You are in a worse position now because of that.
+- **4-5:** It's true, but there's a caveat. The GM reveals something that you must overcome
+  before acting on the answer.
+- **6:** Solid information. You can act on it now, and any flashbacks to prepare for this
+  have zero stress cost.
+- **6+6:** As 6, but also improve your position or effect.
+
+For the adverse facts the GM reveals;
+
+- **No dice:** It's true in the worst possible way and you must face the consequences right now.
+- **1-3:** It is true and very much an obstacle you must deal with before you can go on with
+  whatever you were doing.
+- **4-5:** It turns out to be an inconvenience. You may proceed with what you were doing if
+  you accept a worse position / lesser effect (GM says), deal with it first, or change your
+  approach to circumvent it.
+- **6:** It was either just a false rumor, or an undue exaggeration. It's not a problem at all.
+- **6+6:** Not only as 6, but also something that you can exploit. The GM improves your
+  position or effect.
+
+> ### Example
+>
+> The crew is facing the goons of a rival gang. The slide says that he learned about the most
+> dangerous thug here. He's good with a machete and he's left-handed.
+>
+> The GM splits that into two: Thug with machete, and left-handed. Also adds that the slide heard
+> a rumour that this thug likes to spike his machete with standstill poison. That makes three
+> points that need dice assignments.
+>
+> The slide grabs some dice from the pool and rolls them. Then she proceeds in assigning them to
+> the three points above.
+>
+> - **Machete 4, Left 6, Poison 5**: Yes, the guy with the machete is there, but flanked with two
+>   of his apprentices. He definitely is left handed The Cutter says he's been practicing for that,
+>   zero-cost flashback to sparring with a left-handed friend, giving +1d as a set up. The crew also
+>   has to deal with a desparate position because of the standstill poison if they choose to skirmish
+>   with the machete thug, or they can try to harry him from a distance.
+> - **Machete 6, Left 3, Poison 0**: The crew knows about the machete thug and can easily avoid or
+>   circumvent him, but he's not actually left-handed. He's very much ambidextrous. Anyone going up
+>   against him is in for a surprise, ie. a worse position. He's not the standstill poison etnhusiast
+>   the crew heard about though. That one turned out to be another unassuming but sneaky little thug,
+>   who just happened to slash the Cutter's forearm, numbing it. (The Cutter may resist that as usual)
+
+The crew may opt to roll less dice than points that the GM puts forward, saving some for later.
+That means they have to assign zero dice to some points, so be it.
+
+At the end of the score, if there are any unused information dice, roll them all. You may
+carry over any 6's to the information dice pool of the next score. Information is power, and any
+little bit may be useful at a critical moment.
