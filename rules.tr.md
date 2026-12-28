@@ -342,7 +342,7 @@ _(Zar yok/1-3/4-5/6/6+6)_ Kritik netice genellikle kusuru tamamen ortadan kaldı
 - **Kısıtlayıcı:** Bu icat, yapabileceklerinizi kısıtlayan düşük nitelikli bir muadildir.
   Hareket puanınız ve avanta zarlarınız ne olursa olsun, kullanırken en fazla _(0,1,2,3,5) zar_
   atabilirsiniz.
-- **Çetin:** Bu icadı hakkıyla kullanmak için sıkı bir eğitim gerekir. Güvenle kullanmak isteyen
+- **Zor:** Bu icadı hakkıyla kullanmak için sıkı bir eğitim gerekir. Güvenle kullanmak isteyen
   herkes önce uzun vadeli bir eğitim projesinin _(12,8,6,4,X) dilimli_ saatini doldurmalıdır.
   Eğitimsiz kullanmaya kalkışanlar nafile tesir ve vahim vaziyetle başlar.
 
@@ -468,23 +468,23 @@ Oyun yöneticisinin açıkladığı olumsuz hususlar için
 > ### Örnek
 >
 > Tayfa rakip bir çetenin adamlarıyla karşı karşıya. Kaypak, buradaki en tehlikeli hergele
-> hakkında malumat edindiğini söylüyor. Adam pala kullanmakta usta ve solak.
+> hakkında malumat edindiğini söylüyor. Adam falçata kullanmakta usta ve solak.
 >
-> Oyun yöneticisi bunu ikiye ayırıyor. Hergele palalı ve solak. Bir de Kaypak'ın kulağına
-> bu hergelenin palasına tutulma zehri sürmeyi sevdiğine dair bir rivayet geldiğini ekliyor.
+> Oyun yöneticisi bunu ikiye ayırıyor. Hergele "falçatalı" ve "solak". Bir de Kaypak'ın kulağına
+> bu hergelenin falçatasına Kalzehir sürmeyi sevdiğine dair bir rivayet geldiğini ekliyor.
 > Böylece zar atanması gereken üç husus oluyor.
 >
 > Kaypak havuzdan birkaç zar alıp atıyor. Sonra zarları yukarıdaki üç hususa dağıtıyor.
 >
-> - **Pala 4, Solak 6, Zehir 5**: Evet, palalı hergele orada ama iki yanında birer çırağı var.
+> - **Falçata 4, Solak 6, Zehir 5**: Evet, falçatalı hergele orada ama iki yanında birer çırağı var.
 >   Solak olduğu kesin. Pala buna hazırlandığını söylüyor. Buhran ödemeden solak bir dostuyla
->   talim yaptığı bir evveliyat anlatıyor. Bu hazırlık +1 zar veriyor. Tayfa palalı hergeleyle
->   Cenk etmeyi seçerse tutulma zehri yüzünden vahim bir vaziyetle de baş etmek zorunda.
+>   talim yaptığı bir evveliyat anlatıyor. Bu hazırlık +1 zar veriyor. Tayfa falçatalı hergeleyle
+>   Cenk etmeyi seçerse Kalzehir yüzünden vahim bir vaziyetle de baş etmek zorunda.
 >   Ya da adamı uzaktan taciz etmeyi deneyebilirler.
-> - **Pala 6, Solak 3, Zehir 0**: Tayfa palalı hergeleyi tanıyor, ondan kolayca sakınabilir ya da
->   etrafından dolanabilir. Ama adam aslında solak değil. İki elini de pekâlâ kullanıyor.
+> - **Falçata 6, Solak 3, Zehir 0**: Tayfa Falçatalı hergeleyi tanıyor, ondan kolayca sakınabilir
+>   ya da etrafından dolanabilir. Ama adam aslında solak değil. İki elini de pekâlâ kullanıyor.
 >   Karşısına çıkacak kişiyi bir sürpriz, yani daha kötü bir vaziyet bekliyor. Gelgelelim
->   tayfanın duyduğu tutulma zehri meraklısı bu adam değilmiş. O, kendi hâlinde görünen ama
+>   tayfanın duyduğu Kalzehir meraklısı bu adam değilmiş. O, kendi hâlinde görünen ama
 >   pek sinsi başka bir hergeleymiş. Az önce Pala'nın ön koluna bir kesik atıp kolunu uyuşturuverdi.
 >   (Pala her zamanki gibi buna mukavemet edebilir.)
 
